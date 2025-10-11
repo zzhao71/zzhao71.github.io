@@ -7,7 +7,7 @@ main:
     pdf: https://www.arxiv.org/abs/2509.25729 
     code: https://github.com/zzhao71/Controlled-Generation-for-Private-Synthetic-Text 
     bibtex: ./assets/files/controlled_generation.html
-    image: ./assets/img/controlled_generation.pdf
+    image: ./assets/img/controlled_generation.png
 
   - title: "SynthTextEval: Synthetic Text Data Generation and Evaluation for High-Stakes Domains"
     authors: Krithika Ramesh, Daniel Smolyak, <strong>Zihao Zhao</strong>, Nupoor Gandhi, Ritu Agarwal, Margrét Bjarnadóttir, Anjalie Field
