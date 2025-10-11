@@ -13,6 +13,7 @@ Previously, I completed my undergraduate studies at Johns Hopkins University wit
 I’m always happy to collaborate! If you’re interested in working together, feel free to reach out to me at zzhao71[at]jhu.edu.
 
 ## News
+- [09/2024] Our paper "Controlled Generation for Private Synthetic Text" has been accepted to EMNLP 2025! Check out the [paper](https://www.arxiv.org/abs/2509.25729) and the [code](https://github.com/your-repo/code) repository. 
 
 
 {% include_relative _includes/publications.md %}
