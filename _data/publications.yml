@@ -1,9 +1,18 @@
 main:
 
+  - title: "Controlled Generation for Private Synthetic Text"
+    authors: <strong>Zihao Zhao</strong>, Anjalie Field
+    conference_short: EMNLP 
+    conference: Conference on Empirical Methods in Natural Language Processing <strong>(EMNLP)</strong>, 2025.
+    pdf: https://www.arxiv.org/abs/2509.25729 
+    code: https://github.com/zzhao71/Controlled-Generation-for-Private-Synthetic-Text 
+    bibtex: ./assets/files/controlled_generation.html
+    image: ./assets/img/controlled_generation.pdf
+
   - title: "SynthTextEval: Synthetic Text Data Generation and Evaluation for High-Stakes Domains"
     authors: Krithika Ramesh, Daniel Smolyak, <strong>Zihao Zhao</strong>, Nupoor Gandhi, Ritu Agarwal, Margrét Bjarnadóttir, Anjalie Field
-    conference_short: In Submission
-    conference: In Submission
+    conference_short: EMNLP Demo
+    conference: Conference on Empirical Methods in Natural Language Processing <strong>(EMNLP)</strong>, 2025.
     pdf: https://arxiv.org/abs/2507.07229
     code: https://github.com/kr-ramesh/synthtexteval
     bibtex: ./assets/files/syntext.html
