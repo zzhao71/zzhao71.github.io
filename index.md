@@ -6,7 +6,7 @@ layout: homepage
 
 I am a first-year Computer Science Ph.D. student at the [Center for Language and Speech Processing](https://www.clsp.jhu.edu/) at [Johns Hopkins University](https://www.jhu.edu/), where I am fortunate to be co-advised by [Anjalie Field](https://anjalief.github.io/) and [Yinzhi Cao](https://yinzhicao.org/).
 
-My research develops algorithms and systems for trustworthy AI, focusing on the safety, privacy, and alignment of large language and vision models. I am particularly interested in improving alignment without substantially sacrificing model utility, through reasoning-based and post-training methods. I also work on establishing theoretical guarantees for the privacy and safety of AI systems deployed in sensitive domains such as healthcare.
+My research develops algorithms and systems for trustworthy AI, focusing on the safety, privacy, and alignment of large language and vision models. I am particularly interested in improving alignment while minimizing utility loss, through reasoning-based and post-training methods. I also work on establishing theoretical guarantees for the privacy and safety of AI systems deployed in sensitive domains such as healthcare.
 
 Previously, I completed my undergraduate studies at Johns Hopkins University with a double major in Computer Science and Applied Mathematics, and a minor in Psychology.
 
