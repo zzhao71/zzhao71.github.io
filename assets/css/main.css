@@ -7,19 +7,23 @@
 /* ---------- Tokens ---------- */
 
 :root {
-  --bg: #faf9f6;
+  /* The two easiest things to adjust: overall text size (100% is the browser
+     default of 16px; everything on the page scales with it) and the page
+     background. */
+  --text-size: 106%;
+  --bg: #eff4fb;
   --surface: #ffffff;
   --ink: #15181c;
   --text: #30353c;
-  --muted: #667085;
-  --faint: #a0a8b4;
-  --line: #e7e3da;
+  --muted: #5f6a80;
+  --faint: #939cab;
+  --line: #d3deee;
   --accent: #002d72;
   --link: #0a4595;
   --link-underline: rgba(10, 69, 149, 0.32);
-  --pill-bg: #e8eef8;
+  --pill-bg: #dbe6f7;
   --pill-ink: #0a3a86;
-  --selection: #cfe0f7;
+  --selection: #bfd6f5;
   --shadow: 0 1px 2px rgba(21, 24, 28, 0.05), 0 6px 20px rgba(21, 24, 28, 0.06);
   --shadow-hover: 0 2px 4px rgba(21, 24, 28, 0.06), 0 14px 34px rgba(21, 24, 28, 0.13);
   --radius: 12px;
@@ -38,6 +42,7 @@
 }
 
 html {
+  font-size: var(--text-size);
   -webkit-text-size-adjust: 100%;
   scroll-behavior: smooth;
   scroll-padding-top: 2.5rem;
@@ -113,7 +118,14 @@ img {
 
 .sidebar {
   position: sticky;
-  top: 4rem;
+  /* Normally 4rem from the top. site.js reports the sidebar's height, so a
+     shorter window pins it a little higher instead of cutting off its end. */
+  top: clamp(1rem, calc(100vh - var(--sidebar-height, 0px) - 1rem), 4rem);
+}
+
+/* Set by site.js when the window is too short to show the whole sidebar. */
+.sidebar.is-unpinned {
+  position: static;
 }
 
 .avatar {
@@ -583,13 +595,6 @@ img {
 }
 
 /* ---------- Responsive ---------- */
-
-/* Keep the sidebar in the flow when the window is too short to show all of it. */
-@media (max-height: 760px) {
-  .sidebar {
-    position: static;
-  }
-}
 
 @media (max-width: 1040px) {
   .page {

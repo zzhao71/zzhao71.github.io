@@ -47,6 +47,25 @@
     markCurrent();
   }
 
+  // ----- Keep the sidebar pinned only while all of it fits in the window -----
+  var sidebar = document.querySelector(".sidebar");
+  if (sidebar) {
+    var fitSidebar = function () {
+      var height = sidebar.offsetHeight;
+      var rem = parseFloat(window.getComputedStyle(document.documentElement).fontSize) || 16;
+      // The styles use the height to pin the sidebar higher in a shorter window,
+      // up to 1rem from the top with 1rem to spare below it.
+      sidebar.style.setProperty("--sidebar-height", height + "px");
+      sidebar.classList.toggle("is-unpinned", height + 2 * rem > window.innerHeight);
+    };
+    window.addEventListener("resize", fitSidebar);
+    window.addEventListener("load", fitSidebar);
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(fitSidebar);
+    }
+    fitSidebar();
+  }
+
   // ----- Click a publication figure to view it full size -----
   var zoomLinks = document.querySelectorAll("a[data-zoom]");
   if (!zoomLinks.length || typeof HTMLDialogElement === "undefined") {
