@@ -4,7 +4,7 @@ layout: homepage
 
 ## About Me
 
-I am a second-year Computer Science Ph.D. student at the [Center for Language and Speech Processing](https://www.clsp.jhu.edu/) at [Johns Hopkins University](https://www.jhu.edu/), where I am fortunate to be co-advised by [Anjalie Field](https://anjalief.github.io/) and [Yinzhi Cao](https://yinzhicao.org/). I am also a [MATS](https://www.matsprogram.org/) fellow and a [SPAR](https://sparai.org/) mentor.
+I am a second-year Computer Science Ph.D. student at the [Center for Language and Speech Processing](https://www.clsp.jhu.edu/) at [Johns Hopkins University](https://www.jhu.edu/), where I am fortunate to be co-advised by [Anjalie Field](https://anjalief.github.io/) and [Yinzhi Cao](https://yinzhicao.org/). I am also a [MATS](https://www.matsprogram.org/) fellow.
 
 My research focuses on AI safety and privacy. On the safety side, I study how misaligned behavior emerges during training and deployment and how we can monitor and mitigate it. My current work explores how narrow fine-tuning can lead to broader misalignment in language models, how collusion spreads among interacting agents, and whether models’ internal activations can help us detect and control collusive behavior.
 
@@ -29,3 +29,8 @@ I’m always happy to collaborate! If you’re interested in working together, f
 
 I was a teaching assistant for the following courses:
 - Time Series Analysis (Spring 2024, Spring 2025)
+
+## Mentoring
+
+I am a mentor for the following programs:
+- [SPAR](https://sparai.org/), a three-month fellowship for AI safety and policy projects
