@@ -33,4 +33,4 @@ I was a teaching assistant for the following courses:
 ## Mentoring
 
 I am a mentor for the following programs:
-- [SPAR](https://sparai.org/), a three-month fellowship for AI safety and policy projects
+- [SPAR](https://sparai.org/) (Fall 2026): [Understanding and Monitoring Collusion in LLM Multi-Agent Systems](https://sparai.org/projects/f26/recDQmFvumFiPhPZs/)
