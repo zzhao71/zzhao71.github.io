@@ -1,51 +1,29 @@
-<h2 id="publications" style="margin: 2px 0px -15px;">Publications</h2>
+<h2 id="publications">Publications</h2>
 
-<div class="publications">
-<ol class="bibliography">
-
-{% for link in site.data.publications.main %}
-
-<li>
-<div class="pub-row">
-  <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
-    {% if link.image %} 
-    <img src="{{ link.image }}" class="teaser img-fluid z-depth-1" style="width=100;height=40%">
-    {% if link.conference_short %} 
-    <abbr class="badge">{{ link.conference_short }}</abbr>
-    {% endif %}
-    {% endif %}
+<ol class="pubs">
+{% for pub in site.data.publications.main %}
+<li class="pub{% unless pub.image %} no-figure{% endunless %}">
+  {% if pub.image %}
+  <a class="pub-figure{% if pub.image_fit == "cover" %} is-cover{% endif %}" href="{{ pub.image }}" data-zoom data-caption="{{ pub.title | escape }}" aria-label="View the figure from {{ pub.title | escape }}">
+    <img src="{{ pub.image }}" alt="" loading="lazy" decoding="async"{% if pub.image_position %} style="object-position: {{ pub.image_position }};"{% endif %}>
+  </a>
+  {% endif %}
+  <div class="pub-body">
+    <h3 class="pub-title">{% if pub.pdf %}<a href="{{ pub.pdf }}">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</h3>
+    <p class="pub-authors">{{ pub.authors }}</p>
+    <p class="pub-venue">
+      {% if pub.conference_short %}<span class="pill">{{ pub.conference_short | strip }}{% if pub.year %} {{ pub.year }}{% endif %}</span>{% endif %}
+      {% if pub.conference %}<span>{{ pub.conference }}</span>{% endif %}
+    </p>
+    <p class="pub-links">
+      {% if pub.pdf %}<a href="{{ pub.pdf }}" target="_blank" rel="noopener"><i class="fa-regular fa-file-lines" aria-hidden="true"></i>Paper</a>{% endif %}
+      {% if pub.code %}<a href="{{ pub.code }}" target="_blank" rel="noopener"><i class="fa-solid fa-code" aria-hidden="true"></i>Code</a>{% endif %}
+      {% if pub.page %}<a href="{{ pub.page }}" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>Project page</a>{% endif %}
+      {% if pub.bibtex %}<a href="{{ pub.bibtex }}" target="_blank" rel="noopener"><i class="fa-solid fa-quote-right" aria-hidden="true"></i>BibTeX</a>{% endif %}
+      {% if pub.notes %}<strong class="pub-note">{{ pub.notes }}</strong>{% endif %}
+      {% if pub.others %}{{ pub.others }}{% endif %}
+    </p>
   </div>
-  <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
-      <div class="title"><a href="{{ link.pdf }}">{{ link.title }}</a></div>
-      <div class="author">{{ link.authors }}</div>
-      <div class="periodical"><em>{{ link.conference }}</em>
-      </div>
-    <div class="links">
-      {% if link.pdf %} 
-      <a href="{{ link.pdf }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
-      {% endif %}
-      {% if link.code %} 
-      <a href="{{ link.code }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Code</a>
-      {% endif %}
-      {% if link.page %} 
-      <a href="{{ link.page }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Project Page</a>
-      {% endif %}
-      {% if link.bibtex %} 
-      <a href="{{ link.bibtex }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">BibTex</a>
-      {% endif %}
-      {% if link.notes %} 
-      <strong> <i style="color:#e74d3c">{{ link.notes }}</i></strong>
-      {% endif %}
-      {% if link.others %} 
-      {{ link.others }}
-      {% endif %}
-    </div>
-  </div>
-</div>
 </li>
-<br>
-
 {% endfor %}
-
 </ol>
-</div>
