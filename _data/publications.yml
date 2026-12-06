@@ -1,5 +1,22 @@
 main:
 
+  - title: "Exploring The Empirical Privacy Landscape of Synthetic Data"
+    authors: <strong>Zihao Zhao</strong>, Avi Schwarzschild, Casey Meehan, Katherine Lee, Zhili Feng, Dylan Sam
+    conference_short: arXiv
+    conference: "arXiv preprint arXiv:2610.22659, 2026."
+    pdf: https://arxiv.org/abs/2610.22659
+    bibtex: ./assets/files/empirical_privacy.html
+    image: ./assets/img/empirical_privacy.png
+
+  - title: "AdaProb: Efficient Machine Unlearning via Adaptive Probability"
+    authors: <strong>Zihao Zhao</strong>, Yuchen Yang, Anjalie Field, Yinzhi Cao
+    conference_short: ICLR Workshop
+    conference: ICLR Workshop on Navigating and Addressing Data Problems for Foundation Models <strong>(DATA-FM)</strong>, 2026.
+    pdf: https://arxiv.org/abs/2411.02622
+    code: https://github.com/zzhao71/AdaProb
+    bibtex: ./assets/files/adaprob.html
+    image: ./assets/img/adaprob.png
+
   - title: "Controlled Generation for Private Synthetic Text"
     authors: <strong>Zihao Zhao</strong>, Anjalie Field
     conference_short: EMNLP 
