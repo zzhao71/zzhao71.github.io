@@ -65,13 +65,40 @@
   closeButton.textContent = "×";
   var image = document.createElement("img");
   image.alt = "";
+  var scroller = document.createElement("div");
+  scroller.className = "lightbox-scroll";
+  scroller.appendChild(image);
+  var hint = document.createElement("p");
+  hint.className = "lightbox-hint";
+  hint.textContent = "Scroll sideways to see the whole figure";
+  hint.hidden = true;
   var caption = document.createElement("figcaption");
 
   figure.appendChild(closeButton);
-  figure.appendChild(image);
+  figure.appendChild(scroller);
+  figure.appendChild(hint);
   figure.appendChild(caption);
   dialog.appendChild(figure);
   document.body.appendChild(dialog);
+
+  // A very wide figure would shrink to a sliver on a narrow screen. It is
+  // flagged here so the styles can show it taller there, scrolling sideways.
+  function fitFigure() {
+    if (!image.complete || !image.naturalHeight) {
+      return;
+    }
+    dialog.classList.toggle("is-wide", image.naturalWidth / image.naturalHeight > 3);
+    var overflows = scroller.scrollWidth > scroller.clientWidth + 1;
+    hint.hidden = !overflows;
+    // Reachable with the keyboard only while there is something to scroll.
+    if (overflows) {
+      scroller.tabIndex = 0;
+    } else {
+      scroller.removeAttribute("tabindex");
+    }
+  }
+  image.addEventListener("load", fitFigure);
+  window.addEventListener("resize", fitFigure);
 
   closeButton.addEventListener("click", function () {
     dialog.close();
@@ -89,10 +116,17 @@
         return;
       }
       event.preventDefault();
-      image.src = link.getAttribute("href");
+      var href = link.getAttribute("href");
+      if (image.getAttribute("src") !== href) {
+        dialog.classList.remove("is-wide");
+        hint.hidden = true;
+        image.src = href;
+      }
       caption.textContent = link.getAttribute("data-caption") || "";
       caption.hidden = !caption.textContent;
       dialog.showModal();
+      fitFigure();
+      scroller.scrollLeft = 0;
     });
   });
 })();

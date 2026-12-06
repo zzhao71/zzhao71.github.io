@@ -2,7 +2,9 @@
 #   conference_short + year : the small venue tag, e.g. "EMNLP 2025"
 #   conference              : full venue name shown next to the tag
 #   image                   : figure shown beside the paper; the whole figure is shown by default
-#   image_fit: cover        : optional, fills the frame by cropping (useful for very wide figures)
+#   thumb                   : optional, a different image for the small card, e.g. a two-row version of a
+#                             very wide figure (a click still opens the full image)
+#   image_fit: cover        : optional, fills the frame by cropping the figure
 #   image_position          : with image_fit: cover, which part to show, e.g. "left center"
 main:
 
@@ -34,8 +36,7 @@ main:
     code: https://github.com/zzhao71/Controlled-Generation-for-Private-Synthetic-Text 
     bibtex: ./assets/files/controlled_generation.html
     image: ./assets/img/controlled_generation.png
-    image_fit: cover
-    image_position: left center
+    thumb: ./assets/img/controlled_generation_thumb.png
 
   - title: "SynthTextEval: Synthetic Text Data Generation and Evaluation for High-Stakes Domains"
     authors: Krithika Ramesh, Daniel Smolyak, <strong>Zihao Zhao</strong>, Nupoor Gandhi, Ritu Agarwal, Margrét Bjarnadóttir, Anjalie Field

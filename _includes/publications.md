@@ -5,7 +5,7 @@
 <li class="pub{% unless pub.image %} no-figure{% endunless %}">
   {% if pub.image %}
   <a class="pub-figure{% if pub.image_fit == "cover" %} is-cover{% endif %}" href="{{ pub.image }}" data-zoom data-caption="{{ pub.title | escape }}" aria-label="View the figure from {{ pub.title | escape }}">
-    <img src="{{ pub.image }}" alt="" loading="lazy" decoding="async"{% if pub.image_position %} style="object-position: {{ pub.image_position }};"{% endif %}>
+    <img src="{{ pub.thumb | default: pub.image }}" alt="" loading="lazy" decoding="async"{% if pub.image_position %} style="object-position: {{ pub.image_position }};"{% endif %}>
   </a>
   {% endif %}
   <div class="pub-body">

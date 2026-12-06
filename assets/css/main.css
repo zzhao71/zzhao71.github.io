@@ -542,8 +542,19 @@ img {
   display: block;
   width: auto;
   height: auto;
-  max-width: min(88vw, 87.5rem);
+  /* 94vw - 2.2rem is the room inside the dialog, so the figure never overflows it. */
+  max-width: min(88vw, 94vw - 2.2rem, 87.5rem);
   max-height: 78vh;
+}
+
+.lightbox-scroll {
+  overflow-x: auto;
+}
+
+.lightbox-hint {
+  margin: 0.6rem 0 0;
+  color: #667085;
+  font: 500 0.75rem/1.4 var(--font-ui);
 }
 
 .lightbox figcaption {
@@ -665,9 +676,19 @@ img {
   .content > h2:first-child + p {
     font-size: 1.12em;
   }
+
+  /* A very wide figure would be a sliver here: keep it readable, scrolling sideways. */
+  .lightbox.is-wide img {
+    max-width: none;
+    height: min(42vh, 15rem);
+  }
 }
 
 @media (max-width: 620px) {
+  .lightbox-close {
+    right: -0.4rem;
+  }
+
   .pub {
     grid-template-columns: minmax(0, 1fr);
     gap: 1rem;
