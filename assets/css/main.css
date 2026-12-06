@@ -251,9 +251,8 @@ body.font-sans .name {
   gap: 1rem;
   margin: 3.25rem 0 1.3rem;
   color: var(--accent);
-  font: 600 0.79rem/1.2 var(--font-ui);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  font: 700 1.71rem/1.2 var(--font-heading);
+  letter-spacing: -0.02em;
 }
 
 .content h2::after {
@@ -688,6 +687,11 @@ body.font-sans .content > h2:first-child + p {
 
   .content {
     max-width: none;
+  }
+
+  /* Smaller than the name, which is also smaller at this width. */
+  .content h2 {
+    font-size: 1.45rem;
   }
 
   .content > h2:first-child {
